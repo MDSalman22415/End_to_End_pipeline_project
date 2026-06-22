@@ -1,0 +1,31 @@
+City,Property_Type,Size_Sqft,Bedrooms,Bathrooms,Age_Years,Distance_City_Center_KM,Floor_Number,Parking_Spaces,Locality_Rating,House_Price
+Hyderabad,Apartment,973,5,1.0,10,10.1,5,1.0,4.4,14761882
+Chennai,Studio,1206,6,2.0,3,10.1,35,1.0,3.4,9499950
+Chennai,Independent House,4006,2,1.0,17,28.6,28,0.0,4.6,42667955
+Hyderabad,Studio,4911,5,3.0,26,21.0,9,2.0,4.9,39193322
+Pune,Independent House,773,3,5.0,1,2.7,31,2.0,2.8,18428053
+Chennai,Studio,1503,1,1.0,28,31.3,32,0.0,2.6,7508356
+Hyderabad,Independent House,2516,2,5.0,7,24.9,14,,4.2,32378474
+Bangalore,Apartment,3762,1,1.0,6,25.6,15,0.0,2.7,37451534
+Bangalore,Studio,4551,4,2.0,11,31.9,14,3.0,4.0,42125510
+Bangalore,Independent House,3512,2,2.0,13,18.0,21,0.0,2.8,45910991
+Chennai,Studio,2965,1,4.0,2,9.0,36,2.0,3.9,24860327
+Bangalore,Studio,1372,3,4.0,0,21.6,0,0.0,4.8,15190581
+Mumbai,Studio,801,5,2.0,6,6.1,11,3.0,3.3,14046836
+Delhi,Independent House,4580,4,5.0,21,1.5,26,3.0,4.8,73805751
+Chennai,Studio,1003,4,1.0,29,34.5,18,3.0,4.3,7200009
+Pune,Apartment,3612,1,5.0,18,2.8,32,3.0,4.1,34579418
+Bangalore,Villa,2779,4,2.0,13,33.1,11,3.0,2.7,49271963
+Chennai,Studio,3669,4,1.0,12,25.0,39,1.0,4.0,23084951
+Bangalore,Villa,4854,2,3.0,24,20.1,24,1.0,4.5,80178179
+Delhi,Studio,3277,1,4.0,16,6.3,9,3.0,2.6,29845183
+Bangalore,Apartment,2107,1,5.0,34,27.0,32,3.0,4.2,19934276
+Bangalore,Studio,1026,2,3.0,5,16.5,1,3.0,5.0,10009263
+Delhi,Villa,1182,3,2.0,17,33.4,7,3.0,2.9,19409456
+Delhi,Independent House,1889,5,4.0,30,16.4,24,2.0,4.0,30899534
+Delhi,Villa,4823,4,5.0,28,14.1,0,3.0,3.4,89781911
+Hyderabad,Independent House,4736,2,3.0,7,24.8,26,0.0,4.7,59547385
+Chennai,Independent House,894,2,4.0,12,30.0,2,1.0,3.3,10353900
+Mumbai,Independent House,1213,2,4.0,20,26.8,2,3.0,4.5,19235331
+Hyderabad,Independent House,4553,3,5.0,4,3.6,12,1.0,2.9,58702618
+Bangalore,Studio,4931,6,5.0,20,30.7,25,2.0,2.6,40112574

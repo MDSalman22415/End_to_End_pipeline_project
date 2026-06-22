@@ -1,0 +1,6 @@
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+ML_Pipline_project.egg-info/

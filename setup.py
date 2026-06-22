@@ -10,6 +10,7 @@ def get_requriments(filepath: str) -> List[str]:
     with open(filepath) as file_obj:
         requirements = file_obj.readlines()
         requirements = [i.replace("\n", "")for i in requirements]
+        
 
         if HYPHONE_E_DOT in requirements:
             requirements.remove(HYPHONE_E_DOT)
